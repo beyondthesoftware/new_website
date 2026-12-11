@@ -542,3 +542,175 @@ button {
     min-width: 260px;
   }
 }
+
+/* ===========================
+   Insights / Content System
+   =========================== */
+
+/* Filter bar */
+.filter-bar {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 2.5rem;
+}
+
+.filter-btn {
+  border: 2px solid var(--brand-dark);
+  background: transparent;
+  color: var(--brand-dark);
+  padding: 0.4rem 1.1rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--brand-dark);
+  color: #fff;
+}
+
+/* Type badges */
+.type-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  margin-bottom: 0.6rem;
+}
+
+.type-badge--video      { background: #e0f0ff; color: #0059a0; }
+.type-badge--case-study { background: #e6f9ed; color: #1a6b2a; }
+.type-badge--article    { background: #fff4e0; color: #7a4a00; }
+
+/* Tag chips */
+.tags-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-bottom: 1rem;
+}
+
+.tag-chip {
+  display: inline-block;
+  font-size: 0.72rem;
+  background: var(--bg-light);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-muted);
+  padding: 0.2rem 0.55rem;
+  border-radius: 4px;
+}
+
+/* Insight card tweaks */
+.insight-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.insight-card__meta {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+/* Content body (reading layout) */
+.content-body {
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.content-body h2 {
+  font-size: 1.35rem;
+  margin-top: 2.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.content-body h3 {
+  font-size: 1.1rem;
+  margin-top: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.content-body p {
+  line-height: 1.8;
+  margin-bottom: 1.2rem;
+}
+
+.content-body ul,
+.content-body ol {
+  padding-left: 1.5rem;
+  margin-bottom: 1.2rem;
+}
+
+.content-body li {
+  line-height: 1.8;
+  margin-bottom: 0.4rem;
+}
+
+.content-body blockquote {
+  border-left: 4px solid var(--brand-dark);
+  padding: 0.75rem 1.25rem;
+  margin: 2rem 0;
+  color: #555;
+  font-style: italic;
+  font-size: 1.08rem;
+  background: var(--bg-light);
+  border-radius: 0 0.4rem 0.4rem 0;
+}
+
+.content-back-link {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.content-back-link a {
+  font-weight: 600;
+  color: var(--brand-dark);
+  text-decoration: none;
+}
+
+.content-back-link a:hover {
+  text-decoration: underline;
+}
+
+/* Video embed (responsive 16:9) */
+.video-embed {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 0.6rem;
+  margin-bottom: 2rem;
+  background: #000;
+}
+
+.video-embed iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Case study section H2 styling */
+.content-body--case-study h2 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-top: 2.5rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--brand-dark);
+}
