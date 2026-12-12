@@ -42,4 +42,19 @@ document.addEventListener("DOMContentLoaded", function () {
     container.addEventListener("scroll", updateButtons);
     updateButtons(); // Initial state
   });
+
+  // Insights filter buttons
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  if (filterBtns.length) {
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        document.querySelectorAll('.insight-card').forEach(card => {
+          card.style.display = (filter === 'all' || card.dataset.type === filter) ? '' : 'none';
+        });
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  }
 });
